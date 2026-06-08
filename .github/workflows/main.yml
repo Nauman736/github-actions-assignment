@@ -1,0 +1,21 @@
+name: Assignment4-CICD
+
+on:
+  push:
+
+jobs:
+  my-job:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Show Current Directory
+        run: pwd
+
+      - name: List Files
+        run: ls -la
+
+      - name: Create Directory
+        run: mkdir Assignment4Folder
+
+      - name: Print Message
+        run: echo "I am learning Github Actions"
